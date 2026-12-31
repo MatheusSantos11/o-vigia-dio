@@ -1,0 +1,15 @@
+# Gerado pelo Maven
+target/
+
+# Alertas gravados com --json
+*.jsonl
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+out/

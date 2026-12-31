@@ -1,0 +1,173 @@
+2026-12-30T19:12:40.500915-03:00 servidor sshd[1845]: Accepted publickey for ana from 192.168.0.10 port 53403 ssh2: ED25519 SHA256:exemploExemploExemploExemploExemploExemplo0
+2026-12-30T19:12:40.503161-03:00 servidor sshd[1845]: pam_unix(sshd:session): session opened for user ana(uid=1000) by ana(uid=0)
+2026-12-30T19:17:01.118000-03:00 servidor CRON[2025]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-30T19:17:01.127000-03:00 servidor CRON[2025]: pam_unix(cron:session): session closed for user root
+2026-12-30T19:49:30.503161-03:00 servidor sshd[1845]: Disconnected from user ana 192.168.0.10 port 53403
+2026-12-30T19:49:30.504161-03:00 servidor sshd[1845]: pam_unix(sshd:session): session closed for user ana
+2026-12-30T20:17:01.118000-03:00 servidor CRON[2034]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-30T20:17:01.127000-03:00 servidor CRON[2034]: pam_unix(cron:session): session closed for user root
+2026-12-30T21:17:01.118000-03:00 servidor CRON[2037]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-30T21:17:01.127000-03:00 servidor CRON[2037]: pam_unix(cron:session): session closed for user root
+2026-12-30T21:47:03.416987-03:00 servidor sshd[1851]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.0.10  user=ana
+2026-12-30T21:47:05.493210-03:00 servidor sshd[1851]: Failed password for ana from 192.168.0.10 port 58416 ssh2
+2026-12-30T21:47:05.620239-03:00 servidor sshd[1851]: Connection closed by authenticating user ana 192.168.0.10 port 58416 [preauth]
+2026-12-30T21:47:09.516588-03:00 servidor sshd[1859]: Accepted password for ana from 192.168.0.10 port 52429 ssh2
+2026-12-30T21:47:09.518476-03:00 servidor sshd[1859]: pam_unix(sshd:session): session opened for user ana(uid=1000) by ana(uid=0)
+2026-12-30T22:02:49.518476-03:00 servidor sshd[1859]: Disconnected from user ana 192.168.0.10 port 52429
+2026-12-30T22:02:49.521241-03:00 servidor sshd[1859]: pam_unix(sshd:session): session closed for user ana
+2026-12-30T22:17:01.118000-03:00 servidor CRON[2039]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-30T22:17:01.127000-03:00 servidor CRON[2039]: pam_unix(cron:session): session closed for user root
+2026-12-30T23:17:01.118000-03:00 servidor CRON[2045]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-30T23:17:01.127000-03:00 servidor CRON[2045]: pam_unix(cron:session): session closed for user root
+2026-12-30T23:31:10.708537-03:00 servidor sshd[1869]: Invalid user pi from 198.51.100.9 port 57852
+2026-12-30T23:31:10.709638-03:00 servidor sshd[1869]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-30T23:31:10.709638-03:00 servidor sshd[1869]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.9 
+2026-12-30T23:31:12.568248-03:00 servidor sshd[1869]: Failed password for invalid user pi from 198.51.100.9 port 57852 ssh2
+2026-12-30T23:31:12.896898-03:00 servidor sshd[1869]: Connection closed by invalid user pi 198.51.100.9 port 57852 [preauth]
+2026-12-31T00:17:01.118000-03:00 servidor CRON[2053]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-31T00:17:01.127000-03:00 servidor CRON[2053]: pam_unix(cron:session): session closed for user root
+2026-12-31T01:17:01.118000-03:00 servidor CRON[2056]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-31T01:17:01.127000-03:00 servidor CRON[2056]: pam_unix(cron:session): session closed for user root
+2026-12-31T02:14:05.005685-03:00 servidor sshd[1871]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-31T02:14:06.821877-03:00 servidor sshd[1871]: Failed password for root from 203.0.113.45 port 43995 ssh2
+2026-12-31T02:14:12.426962-03:00 servidor sshd[1871]: message repeated 2 times: [ Failed password for root from 203.0.113.45 port 43995 ssh2]
+2026-12-31T02:14:12.735943-03:00 servidor sshd[1871]: Connection closed by authenticating user root 203.0.113.45 port 43995 [preauth]
+2026-12-31T02:14:18.723509-03:00 servidor sshd[1873]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-31T02:14:20.580742-03:00 servidor sshd[1873]: Failed password for root from 203.0.113.45 port 44136 ssh2
+2026-12-31T02:14:26.551697-03:00 servidor sshd[1873]: message repeated 2 times: [ Failed password for root from 203.0.113.45 port 44136 ssh2]
+2026-12-31T02:14:26.917899-03:00 servidor sshd[1873]: Connection closed by authenticating user root 203.0.113.45 port 44136 [preauth]
+2026-12-31T02:14:28.441481-03:00 servidor sshd[1875]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-31T02:14:30.582511-03:00 servidor sshd[1875]: Failed password for root from 203.0.113.45 port 48800 ssh2
+2026-12-31T02:14:30.784842-03:00 servidor sshd[1875]: Connection closed by authenticating user root 203.0.113.45 port 48800 [preauth]
+2026-12-31T02:14:32.455290-03:00 servidor sshd[1880]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-31T02:14:34.511763-03:00 servidor sshd[1880]: Failed password for root from 203.0.113.45 port 52015 ssh2
+2026-12-31T02:14:40.966301-03:00 servidor sshd[1880]: message repeated 2 times: [ Failed password for root from 203.0.113.45 port 52015 ssh2]
+2026-12-31T02:14:41.318017-03:00 servidor sshd[1880]: Connection closed by authenticating user root 203.0.113.45 port 52015 [preauth]
+2026-12-31T02:14:44.941353-03:00 servidor sshd[1882]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-31T02:14:46.917048-03:00 servidor sshd[1882]: Failed password for root from 203.0.113.45 port 32804 ssh2
+2026-12-31T02:14:52.960780-03:00 servidor sshd[1882]: message repeated 2 times: [ Failed password for root from 203.0.113.45 port 32804 ssh2]
+2026-12-31T02:14:53.351956-03:00 servidor sshd[1882]: Connection closed by authenticating user root 203.0.113.45 port 32804 [preauth]
+2026-12-31T02:14:58.800241-03:00 servidor sshd[1891]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-31T02:15:00.716167-03:00 servidor sshd[1891]: Failed password for root from 203.0.113.45 port 36027 ssh2
+2026-12-31T02:15:01.035629-03:00 servidor sshd[1891]: Connection closed by authenticating user root 203.0.113.45 port 36027 [preauth]
+2026-12-31T02:15:04.638552-03:00 servidor sshd[1895]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-31T02:15:06.960274-03:00 servidor sshd[1895]: Failed password for root from 203.0.113.45 port 35947 ssh2
+2026-12-31T02:15:12.720324-03:00 servidor sshd[1895]: message repeated 2 times: [ Failed password for root from 203.0.113.45 port 35947 ssh2]
+2026-12-31T02:15:12.986579-03:00 servidor sshd[1895]: Connection closed by authenticating user root 203.0.113.45 port 35947 [preauth]
+2026-12-31T02:15:16.692916-03:00 servidor sshd[1904]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-31T02:15:18.336170-03:00 servidor sshd[1904]: Failed password for root from 203.0.113.45 port 45413 ssh2
+2026-12-31T02:15:24.725911-03:00 servidor sshd[1904]: message repeated 2 times: [ Failed password for root from 203.0.113.45 port 45413 ssh2]
+2026-12-31T02:15:24.854266-03:00 servidor sshd[1904]: Connection closed by authenticating user root 203.0.113.45 port 45413 [preauth]
+2026-12-31T02:15:27.380227-03:00 servidor sshd[1908]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-31T02:15:29.221730-03:00 servidor sshd[1908]: Failed password for root from 203.0.113.45 port 50272 ssh2
+2026-12-31T02:15:29.526144-03:00 servidor sshd[1908]: Connection closed by authenticating user root 203.0.113.45 port 50272 [preauth]
+2026-12-31T02:15:34.709539-03:00 servidor sshd[1910]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-31T02:15:36.360325-03:00 servidor sshd[1910]: Failed password for root from 203.0.113.45 port 47563 ssh2
+2026-12-31T02:15:42.445881-03:00 servidor sshd[1910]: message repeated 2 times: [ Failed password for root from 203.0.113.45 port 47563 ssh2]
+2026-12-31T02:15:42.593525-03:00 servidor sshd[1910]: Connection closed by authenticating user root 203.0.113.45 port 47563 [preauth]
+2026-12-31T02:15:45.987645-03:00 servidor sshd[1913]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-31T02:15:47.970890-03:00 servidor sshd[1913]: Failed password for root from 203.0.113.45 port 35842 ssh2
+2026-12-31T02:15:54.404770-03:00 servidor sshd[1913]: message repeated 2 times: [ Failed password for root from 203.0.113.45 port 35842 ssh2]
+2026-12-31T02:15:54.561163-03:00 servidor sshd[1913]: Connection closed by authenticating user root 203.0.113.45 port 35842 [preauth]
+2026-12-31T02:15:58.553112-03:00 servidor sshd[1918]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-31T02:16:00.379503-03:00 servidor sshd[1918]: Failed password for root from 203.0.113.45 port 52588 ssh2
+2026-12-31T02:16:00.661739-03:00 servidor sshd[1918]: Connection closed by authenticating user root 203.0.113.45 port 52588 [preauth]
+2026-12-31T02:16:01.888291-03:00 servidor sshd[1922]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-31T02:16:04.117694-03:00 servidor sshd[1922]: Failed password for root from 203.0.113.45 port 57779 ssh2
+2026-12-31T02:16:09.127025-03:00 servidor sshd[1922]: message repeated 2 times: [ Failed password for root from 203.0.113.45 port 57779 ssh2]
+2026-12-31T02:16:09.275562-03:00 servidor sshd[1922]: Connection closed by authenticating user root 203.0.113.45 port 57779 [preauth]
+2026-12-31T02:16:12.056827-03:00 servidor sshd[1929]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-31T02:16:14.261051-03:00 servidor sshd[1929]: Failed password for root from 203.0.113.45 port 48502 ssh2
+2026-12-31T02:16:19.999030-03:00 servidor sshd[1929]: message repeated 2 times: [ Failed password for root from 203.0.113.45 port 48502 ssh2]
+2026-12-31T02:16:20.112049-03:00 servidor sshd[1929]: Connection closed by authenticating user root 203.0.113.45 port 48502 [preauth]
+2026-12-31T02:16:24.887219-03:00 servidor sshd[1935]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-31T02:16:26.979545-03:00 servidor sshd[1935]: Failed password for root from 203.0.113.45 port 46847 ssh2
+2026-12-31T02:16:27.364639-03:00 servidor sshd[1935]: Connection closed by authenticating user root 203.0.113.45 port 46847 [preauth]
+2026-12-31T02:16:32.868143-03:00 servidor sshd[1941]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-31T02:16:34.914038-03:00 servidor sshd[1941]: Failed password for root from 203.0.113.45 port 57578 ssh2
+2026-12-31T02:16:41.219802-03:00 servidor sshd[1941]: message repeated 2 times: [ Failed password for root from 203.0.113.45 port 57578 ssh2]
+2026-12-31T02:16:41.377740-03:00 servidor sshd[1941]: Connection closed by authenticating user root 203.0.113.45 port 57578 [preauth]
+2026-12-31T02:17:01.118000-03:00 servidor CRON[2065]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-31T02:17:01.127000-03:00 servidor CRON[2065]: pam_unix(cron:session): session closed for user root
+2026-12-31T03:02:18.564923-03:00 servidor sshd[1950]: Invalid user admin from 2001:db8:bad::17 port 37077
+2026-12-31T03:02:18.566336-03:00 servidor sshd[1950]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-31T03:02:18.566336-03:00 servidor sshd[1950]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=2001:db8:bad::17 
+2026-12-31T03:02:20.862232-03:00 servidor sshd[1950]: Failed password for invalid user admin from 2001:db8:bad::17 port 37077 ssh2
+2026-12-31T03:02:21.255850-03:00 servidor sshd[1950]: Connection closed by invalid user admin 2001:db8:bad::17 port 37077 [preauth]
+2026-12-31T03:02:41.793522-03:00 servidor sshd[1953]: Invalid user test from 2001:db8:bad::17 port 44630
+2026-12-31T03:02:41.795026-03:00 servidor sshd[1953]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-31T03:02:41.795026-03:00 servidor sshd[1953]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=2001:db8:bad::17 
+2026-12-31T03:02:44.109215-03:00 servidor sshd[1953]: Failed password for invalid user test from 2001:db8:bad::17 port 44630 ssh2
+2026-12-31T03:02:44.411957-03:00 servidor sshd[1953]: Connection closed by invalid user test 2001:db8:bad::17 port 44630 [preauth]
+2026-12-31T03:03:03.960782-03:00 servidor sshd[1962]: Invalid user oracle from 2001:db8:bad::17 port 50958
+2026-12-31T03:03:03.962064-03:00 servidor sshd[1962]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-31T03:03:03.962064-03:00 servidor sshd[1962]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=2001:db8:bad::17 
+2026-12-31T03:03:05.855703-03:00 servidor sshd[1962]: Failed password for invalid user oracle from 2001:db8:bad::17 port 50958 ssh2
+2026-12-31T03:03:06.233757-03:00 servidor sshd[1962]: Connection closed by invalid user oracle 2001:db8:bad::17 port 50958 [preauth]
+2026-12-31T03:03:22.088587-03:00 servidor sshd[1967]: Invalid user git from 2001:db8:bad::17 port 32923
+2026-12-31T03:03:22.090355-03:00 servidor sshd[1967]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-31T03:03:22.090355-03:00 servidor sshd[1967]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=2001:db8:bad::17 
+2026-12-31T03:03:24.308726-03:00 servidor sshd[1967]: Failed password for invalid user git from 2001:db8:bad::17 port 32923 ssh2
+2026-12-31T03:03:24.421368-03:00 servidor sshd[1967]: Connection closed by invalid user git 2001:db8:bad::17 port 32923 [preauth]
+2026-12-31T03:03:47.995176-03:00 servidor sshd[1973]: Invalid user ubuntu from 2001:db8:bad::17 port 46590
+2026-12-31T03:03:47.996641-03:00 servidor sshd[1973]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-31T03:03:47.996641-03:00 servidor sshd[1973]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=2001:db8:bad::17 
+2026-12-31T03:03:50.055854-03:00 servidor sshd[1973]: Failed password for invalid user ubuntu from 2001:db8:bad::17 port 46590 ssh2
+2026-12-31T03:03:50.402306-03:00 servidor sshd[1973]: Connection closed by invalid user ubuntu 2001:db8:bad::17 port 46590 [preauth]
+2026-12-31T03:04:13.329364-03:00 servidor sshd[1975]: Invalid user postgres from 2001:db8:bad::17 port 43276
+2026-12-31T03:04:13.331132-03:00 servidor sshd[1975]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-31T03:04:13.331132-03:00 servidor sshd[1975]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=2001:db8:bad::17 
+2026-12-31T03:04:14.951565-03:00 servidor sshd[1975]: Failed password for invalid user postgres from 2001:db8:bad::17 port 43276 ssh2
+2026-12-31T03:04:15.125525-03:00 servidor sshd[1975]: Connection closed by invalid user postgres 2001:db8:bad::17 port 43276 [preauth]
+2026-12-31T03:04:36.316165-03:00 servidor sshd[1979]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=2001:db8:bad::17  user=ana
+2026-12-31T03:04:38.080721-03:00 servidor sshd[1979]: Failed password for ana from 2001:db8:bad::17 port 42492 ssh2
+2026-12-31T03:04:38.297018-03:00 servidor sshd[1979]: Connection closed by authenticating user ana 2001:db8:bad::17 port 42492 [preauth]
+2026-12-31T03:05:03.348398-03:00 servidor sshd[1981]: Invalid user deploy from 2001:db8:bad::17 port 35456
+2026-12-31T03:05:03.349595-03:00 servidor sshd[1981]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-31T03:05:03.349595-03:00 servidor sshd[1981]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=2001:db8:bad::17 
+2026-12-31T03:05:05.291356-03:00 servidor sshd[1981]: Failed password for invalid user deploy from 2001:db8:bad::17 port 35456 ssh2
+2026-12-31T03:05:05.450489-03:00 servidor sshd[1981]: Connection closed by invalid user deploy 2001:db8:bad::17 port 35456 [preauth]
+2026-12-31T03:05:28.947175-03:00 servidor sshd[1983]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=2001:db8:bad::17  user=backup
+2026-12-31T03:05:31.016819-03:00 servidor sshd[1983]: Failed password for backup from 2001:db8:bad::17 port 46020 ssh2
+2026-12-31T03:05:31.302913-03:00 servidor sshd[1983]: Connection closed by authenticating user backup 2001:db8:bad::17 port 46020 [preauth]
+2026-12-31T03:17:01.118000-03:00 servidor CRON[2073]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-31T03:17:01.127000-03:00 servidor CRON[2073]: pam_unix(cron:session): session closed for user root
+2026-12-31T04:17:01.118000-03:00 servidor CRON[2080]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-31T04:17:01.127000-03:00 servidor CRON[2080]: pam_unix(cron:session): session closed for user root
+2026-12-31T04:18:51.360858-03:00 servidor sshd[1986]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.77  user=backup
+2026-12-31T04:18:53.438741-03:00 servidor sshd[1986]: Failed password for backup from 198.51.100.77 port 33476 ssh2
+2026-12-31T04:18:58.825862-03:00 servidor sshd[1986]: message repeated 2 times: [ Failed password for backup from 198.51.100.77 port 33476 ssh2]
+2026-12-31T04:18:58.997109-03:00 servidor sshd[1986]: Connection closed by authenticating user backup 198.51.100.77 port 33476 [preauth]
+2026-12-31T04:19:01.560909-03:00 servidor sshd[1988]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.77  user=backup
+2026-12-31T04:19:03.651503-03:00 servidor sshd[1988]: Failed password for backup from 198.51.100.77 port 55535 ssh2
+2026-12-31T04:19:03.762179-03:00 servidor sshd[1988]: Connection closed by authenticating user backup 198.51.100.77 port 55535 [preauth]
+2026-12-31T04:19:05.104901-03:00 servidor sshd[1996]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.77  user=backup
+2026-12-31T04:19:06.782577-03:00 servidor sshd[1996]: Failed password for backup from 198.51.100.77 port 38202 ssh2
+2026-12-31T04:19:12.824204-03:00 servidor sshd[1996]: message repeated 2 times: [ Failed password for backup from 198.51.100.77 port 38202 ssh2]
+2026-12-31T04:19:13.040535-03:00 servidor sshd[1996]: Connection closed by authenticating user backup 198.51.100.77 port 38202 [preauth]
+2026-12-31T04:19:14.560282-03:00 servidor sshd[2004]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.77  user=backup
+2026-12-31T04:19:16.676622-03:00 servidor sshd[2004]: Failed password for backup from 198.51.100.77 port 54835 ssh2
+2026-12-31T04:19:16.828684-03:00 servidor sshd[2004]: Connection closed by authenticating user backup 198.51.100.77 port 54835 [preauth]
+2026-12-31T04:19:21.656743-03:00 servidor sshd[2012]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.77  user=backup
+2026-12-31T04:19:24.018996-03:00 servidor sshd[2012]: Failed password for backup from 198.51.100.77 port 59612 ssh2
+2026-12-31T04:19:29.978840-03:00 servidor sshd[2012]: message repeated 2 times: [ Failed password for backup from 198.51.100.77 port 59612 ssh2]
+2026-12-31T04:19:30.196966-03:00 servidor sshd[2012]: Connection closed by authenticating user backup 198.51.100.77 port 59612 [preauth]
+2026-12-31T04:19:35.042170-03:00 servidor sshd[2015]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.77  user=backup
+2026-12-31T04:19:37.112996-03:00 servidor sshd[2015]: Failed password for backup from 198.51.100.77 port 35151 ssh2
+2026-12-31T04:19:37.378385-03:00 servidor sshd[2015]: Connection closed by authenticating user backup 198.51.100.77 port 35151 [preauth]
+2026-12-31T04:19:43.412166-03:00 servidor sshd[2023]: Accepted password for backup from 198.51.100.77 port 57557 ssh2
+2026-12-31T04:19:43.413721-03:00 servidor sshd[2023]: pam_unix(sshd:session): session opened for user backup(uid=34) by backup(uid=0)
+2026-12-31T04:26:08.413721-03:00 servidor sshd[2023]: Disconnected from user backup 198.51.100.77 port 57557
+2026-12-31T04:26:08.416458-03:00 servidor sshd[2023]: pam_unix(sshd:session): session closed for user backup
+2026-12-31T05:17:01.118000-03:00 servidor CRON[2089]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-31T05:17:01.127000-03:00 servidor CRON[2089]: pam_unix(cron:session): session closed for user root
+2026-12-31T06:17:01.118000-03:00 servidor CRON[2093]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-31T06:17:01.127000-03:00 servidor CRON[2093]: pam_unix(cron:session): session closed for user root
+2026-12-31T07:17:01.118000-03:00 servidor CRON[2096]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-31T07:17:01.127000-03:00 servidor CRON[2096]: pam_unix(cron:session): session closed for user root
+2026-12-31T08:05:22.624616-03:00 servidor sshd[1861]: Accepted publickey for ana from 192.168.0.10 port 52569 ssh2: ED25519 SHA256:exemploExemploExemploExemploExemploExemplo0
+2026-12-31T08:05:22.627414-03:00 servidor sshd[1861]: pam_unix(sshd:session): session opened for user ana(uid=1000) by ana(uid=0)
+2026-12-31T08:17:01.118000-03:00 servidor CRON[2101]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-31T08:17:01.127000-03:00 servidor CRON[2101]: pam_unix(cron:session): session closed for user root
+2026-12-31T08:30:52.627414-03:00 servidor sshd[1861]: Disconnected from user ana 192.168.0.10 port 52569
+2026-12-31T08:30:52.629192-03:00 servidor sshd[1861]: pam_unix(sshd:session): session closed for user ana
